@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|c:\\prashant kumar projects\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D212F8-6AF8-4606-903E-E8D3FF05B48C}|HCAEFLoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:18:46.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:18:31.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:16:58.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:15:24.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "Data\\HCADbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:14:49.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "Models\\Shift.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:13:24.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\Prashant Kumar Projects\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "Models\\Nurse.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:12:23.381Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
